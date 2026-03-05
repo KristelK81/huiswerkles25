@@ -1,0 +1,9 @@
+body{
+    background:#f4f6f9;
+}
+
+.form-container{
+    max-width:650px;
+    margin:auto;
+    margin-top:60px;
+}
